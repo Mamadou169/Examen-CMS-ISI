@@ -1,0 +1,14 @@
+# Ignorer les fichiers de base de WordPress
+wp-admin/
+wp-includes/
+*.php
+!wp-content/
+wp-content/*
+!wp-content/themes/
+wp-content/themes/*
+!wp-content/themes/hello-elementor-isi/
+!wp-content/plugins/
+wp-content/plugins/*
+!wp-content/plugins/elementor/
+# Ne pas ignorer le fichier SQL de la base de données
+!local.sql
